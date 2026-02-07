@@ -70,6 +70,20 @@ news-summary-app/
 - `GET /api/news?country=kr&category=technology` — 뉴스 목록 (요약 포함)
 - `GET /api/categories` — 지원 카테고리 목록
 
+## GitHub에 올리기 (이 폴더만 독립 저장소로)
+
+1. [GitHub](https://github.com/new)에서 **새 저장소** 생성 (이름 예: `news-summary-app`). README, .gitignore 추가하지 않기.
+2. 아래 명령을 프로젝트 폴더에서 실행 (`YOUR_USERNAME`, `news-summary-app`를 본인 값으로 바꾸기):
+
+```bash
+cd /Users/osh/myWorkspace/news-summary-app
+git remote add origin https://github.com/YOUR_USERNAME/news-summary-app.git
+git branch -M main
+git push -u origin main
+```
+
+---
+
 ## 배포
 
 아래 플랫폼은 **무료 플랜**으로 배포할 수 있습니다. 저장소를 GitHub에 올린 뒤 연결하면 됩니다.
